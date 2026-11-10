@@ -1,0 +1,34 @@
+[
+    {
+        "merged": "com.wenbo.miniplayer.app-debug-45:/drawable_ic_notif_pause.xml.flat",
+        "source": "com.wenbo.miniplayer.app-main-47:/drawable/ic_notif_pause.xml"
+    },
+    {
+        "merged": "com.wenbo.miniplayer.app-debug-45:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.wenbo.miniplayer.app-main-47:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.wenbo.miniplayer.app-debug-45:/drawable_ic_notif_play.xml.flat",
+        "source": "com.wenbo.miniplayer.app-main-47:/drawable/ic_notif_play.xml"
+    },
+    {
+        "merged": "com.wenbo.miniplayer.app-debug-45:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.wenbo.miniplayer.app-main-47:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.wenbo.miniplayer.app-debug-45:/drawable_ic_stat_play.xml.flat",
+        "source": "com.wenbo.miniplayer.app-main-47:/drawable/ic_stat_play.xml"
+    },
+    {
+        "merged": "com.wenbo.miniplayer.app-debug-45:/drawable_ic_notif_next.xml.flat",
+        "source": "com.wenbo.miniplayer.app-main-47:/drawable/ic_notif_next.xml"
+    },
+    {
+        "merged": "com.wenbo.miniplayer.app-debug-45:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.wenbo.miniplayer.app-main-47:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.wenbo.miniplayer.app-debug-45:/drawable_ic_notif_prev.xml.flat",
+        "source": "com.wenbo.miniplayer.app-main-47:/drawable/ic_notif_prev.xml"
+    }
+]
