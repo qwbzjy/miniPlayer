@@ -1,0 +1,27 @@
+# Gradle / Android build outputs
+*.iml
+.gradle/
+.kotlin/
+build/
+**/build/
+captures/
+.externalNativeBuild/
+.cxx/
+local.properties
+.idea/
+.DS_Store
+
+# APK / AAB artifacts (shipped via GitHub Releases instead)
+*.apk
+*.aab
+*.ap_
+*.dex
+
+# Signing secrets
+*.jks
+*.keystore
+key.properties
+
+# OS / editor
+*.swp
+*.log
